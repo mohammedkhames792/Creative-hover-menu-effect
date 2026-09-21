@@ -38,4 +38,4 @@ A creative navigation menu inspired by the solar system. The project is built en
 Keep `index.html` and `style.css` in the same folder, then open `index.html` in any modern web browser.
 
 ## 🔗 Live Demo
-[View on Vercel]( )
+[View on Vercel](https://creative-hover-menu-effect-hix8yu0v0.vercel.app/ )
